@@ -18,19 +18,19 @@ import { Guild } from '@/types/guild';
 const ITEMS_PER_PAGE = 6;
 
 const categories = [
-    "Programming",
-    "Design",
-    "All",
     "3D",
     "AI",
-    "Crypto",
-    "Artist",
-    "Editing",
-    "Photography",
+    "All",
     "Audio",
-    "Gadget",
+    "Other",
+    "Artist",
+    "Crypto",
+    "Design",
+    "Programming",
     "Gaming",
-    "Other"
+    "Editing",
+    "Gadget",
+    "Photography"
 ];
 
 const platformOptions = ['All', 'Discord', 'Telegram', 'WhatsApp', 'Facebook' , 'Reddit'];
